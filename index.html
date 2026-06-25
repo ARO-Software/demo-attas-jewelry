@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>مجوهرات العطاس — Attas Jewelry | أفينيو مول، الصويفية</title>
+<meta name="description" content="مجوهرات العطاس في أفينيو مول، الصويفية، عمّان — مجوهرات ذهب عيار ٢١ ومقتنيات عصرية أنيقة. تصاميم تقليدية فاخرة وقطع يومية مينيمال. زورونا أو تواصلوا عبر واتساب." />
+<meta name="theme-color" content="#fbf7f1" />
+<meta property="og:title" content="مجوهرات العطاس — Attas Jewelry" />
+<meta property="og:description" content="ذهبٌ يُروى كحكاية — في قلب أفينيو مول، الصويفية." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="assets/photo-4.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    /* --- Palette: bright atelier luxury, brand-authentic --- */
+    --ivory:#fbf7f1;        /* pearl canvas */
+    --ivory-2:#f4ede2;      /* warm panel */
+    --cream-line:#e9ddca;   /* hairlines */
+    --ink:#1c1714;          /* near-black warm */
+    --ink-soft:#43382f;     /* body text */
+    --muted:#8a7a66;        /* captions */
+    --gold:#b6892f;         /* real 21k gold */
+    --gold-bright:#d8ad53;  /* highlight */
+    --gold-deep:#8a6418;
+    --bordeaux:#5a1426;     /* from their gift bag */
+    --bordeaux-soft:#7a2237;
+    --champagne:#efe2cf;
+
+    --maxw:1200px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+    --shadow-soft:0 18px 50px -24px rgba(40,25,10,.35);
+    --shadow-card:0 22px 60px -28px rgba(60,30,10,.4);
+    --grad-gold:linear-gradient(135deg,#8a6418 0%,#d8ad53 28%,#f6e3b0 50%,#cc9f43 72%,#8a6418 100%);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  body{
+    font-family:"Tajawal",system-ui,sans-serif;
+    background:var(--ivory);
+    color:var(--ink-soft);
+    line-height:1.85;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+
+  /* Paper grain + subtle gold-dust atmosphere */
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;
+    background:
+      radial-gradient(60% 50% at 85% 0%, rgba(216,173,83,.10), transparent 70%),
+      radial-gradient(50% 45% at 5% 100%, rgba(90,20,38,.06), transparent 70%);
+  }
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.035;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  h1,h2,h3,.kufi{font-family:"Reem Kufi","Tajawal",serif;font-weight:600;color:var(--ink);line-height:1.3}
+  .ruqaa{font-family:"Aref Ruqaa",serif}
+  .latin{font-family:"Cormorant Garamond",serif;letter-spacing:.18em;font-weight:500}
+
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  section{position:relative;z-index:1}
+
+  .wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(1.15rem,5vw,3.5rem)}
+
+  /* gold text + rule helpers */
+  .goldtext{
+    background:var(--grad-gold);-webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .eyebrow{
+    font-family:"Cormorant Garamond",serif;letter-spacing:.42em;text-transform:uppercase;
+    font-size:clamp(.66rem,2.4vw,.78rem);color:var(--gold-deep);font-weight:600;
+    display:inline-flex;align-items:center;gap:.7rem;
+  }
+  .eyebrow::before,.eyebrow::after{content:"";width:clamp(18px,6vw,34px);height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+  .eyebrow.solo::before{display:none}
+
+  /* ---------------- HEADER ---------------- */
+  header{
+    position:fixed;inset-block-start:0;inset-inline:0;z-index:50;
+    transition:background .5s var(--ease),box-shadow .5s var(--ease),padding .5s var(--ease);
+    padding-block:clamp(.85rem,2.4vw,1.25rem);
+  }
+  header .bar{max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(1.15rem,5vw,3.5rem);
+    display:flex;align-items:center;justify-content:space-between;gap:1rem}
+  header.scrolled{
+    background:rgba(251,247,241,.86);
+    -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);
+    box-shadow:0 1px 0 var(--cream-line),0 14px 30px -26px rgba(40,25,10,.5);
+    padding-block:clamp(.5rem,1.6vw,.7rem);
+  }
+  .brand{display:flex;align-items:center;gap:.7rem}
+  .brand .seal{width:38px;height:38px;flex:none;transition:transform .6s var(--ease)}
+  header.scrolled .brand .seal{transform:scale(.9)}
+  .brand .seal .st{stroke:var(--gold);fill:none;stroke-width:6}
+  .brand-name{display:flex;flex-direction:column;line-height:1}
+  .brand-name b{font-family:"Reem Kufi",serif;font-weight:600;font-size:clamp(1.05rem,4vw,1.3rem);color:var(--ink);letter-spacing:.01em}
+  .brand-name span{font-family:"Cormorant Garamond",serif;letter-spacing:.34em;font-size:.6rem;color:var(--gold-deep);text-transform:uppercase;margin-top:.18rem;font-weight:600}
+
+  nav.desktop{display:none}
+  @media(min-width:920px){
+    nav.desktop{display:flex;gap:clamp(1rem,2.4vw,2.1rem);align-items:center}
+    nav.desktop a{font-size:.95rem;color:var(--ink-soft);position:relative;padding-block:.3rem;transition:color .3s}
+    nav.desktop a::after{content:"";position:absolute;inset-block-end:-2px;inset-inline-end:0;width:0;height:1.5px;background:var(--grad-gold);transition:width .4s var(--ease)}
+    nav.desktop a:hover{color:var(--gold-deep)}
+    nav.desktop a:hover::after{width:100%}
+    .nav-wa{display:none}
+  }
+  .header-cta{
+    display:inline-flex;align-items:center;gap:.45rem;background:var(--ink);color:var(--ivory);
+    padding:.62rem 1.15rem;border-radius:999px;font-size:.85rem;font-weight:500;
+    transition:transform .35s var(--ease),background .35s;min-height:44px;
+  }
+  .header-cta:hover{transform:translateY(-2px);background:var(--bordeaux)}
+  .header-cta svg{width:17px;height:17px;fill:currentColor}
+
+  /* mobile menu toggle */
+  .burger{display:inline-flex;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:11px;min-width:44px;min-height:44px;align-items:center;justify-content:center}
+  .burger span{width:24px;height:2px;background:var(--ink);transition:.4s var(--ease);display:block}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  @media(min-width:920px){.burger{display:none}}
+  .mobile-menu{
+    position:fixed;inset:0;z-index:45;background:var(--ivory);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4rem;
+    opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility .45s;
+  }
+  .mobile-menu.open{opacity:1;visibility:visible}
+  .mobile-menu a{font-family:"Reem Kufi",serif;font-size:1.5rem;color:var(--ink);opacity:0;transform:translateY(14px);transition:.5s var(--ease)}
+  .mobile-menu.open a{opacity:1;transform:none}
+  .mobile-menu.open a:nth-child(1){transition-delay:.08s}
+  .mobile-menu.open a:nth-child(2){transition-delay:.14s}
+  .mobile-menu.open a:nth-child(3){transition-delay:.2s}
+  .mobile-menu.open a:nth-child(4){transition-delay:.26s}
+  .mobile-menu.open a:nth-child(5){transition-delay:.32s}
+  .mobile-menu.open a:nth-child(6){transition-delay:.38s}
+  .mobile-menu .seal-big{width:54px;height:54px;margin-bottom:.4rem;opacity:0;transition:.6s .02s var(--ease)}
+  .mobile-menu.open .seal-big{opacity:1}
+  .mobile-menu .seal-big .st{stroke:var(--gold);fill:none;stroke-width:6}
+
+  /* ---------------- HERO ---------------- */
+  .hero{
+    min-height:100svh;display:flex;align-items:center;
+    padding-block:clamp(7rem,18vh,10rem) clamp(3rem,8vh,5rem);
+    position:relative;overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:clamp(2rem,6vw,4rem);align-items:center;width:100%}
+  @media(min-width:920px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+
+  .hero-copy{position:relative}
+  .hero h1{
+    font-size:clamp(2.7rem,11vw,5.6rem);line-height:1.02;letter-spacing:-.01em;margin-block:.7rem .4rem;
+    font-weight:600;
+  }
+  .hero h1 .l2{display:block;font-family:"Aref Ruqaa",serif;font-weight:700}
+  .hero .latin-name{font-family:"Cormorant Garamond",serif;letter-spacing:.5em;font-size:clamp(.7rem,3vw,.95rem);color:var(--gold-deep);text-transform:uppercase;font-weight:600;margin-bottom:1.6rem;display:block}
+  .hero p.lede{font-size:clamp(1.05rem,3.4vw,1.3rem);max-width:34ch;color:var(--ink-soft);margin-block:1.5rem 2.2rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+
+  .btn{
+    display:inline-flex;align-items:center;gap:.6rem;border-radius:999px;font-weight:500;
+    font-size:1rem;padding:.95rem 1.7rem;min-height:52px;cursor:pointer;border:0;
+    transition:transform .4s var(--ease),box-shadow .4s var(--ease),background .4s;
+    will-change:transform;
+  }
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn-wa{background:#1f7a4d;color:#fff;box-shadow:0 14px 30px -14px rgba(31,122,77,.7)}
+  .btn-wa svg{fill:#fff}
+  .btn-wa:hover{transform:translateY(-3px);box-shadow:0 20px 38px -14px rgba(31,122,77,.85)}
+  .btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--gold)}
+  .btn-ghost:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink);transform:translateY(-3px)}
+  .btn-dark{background:var(--ink);color:var(--ivory)}
+  .btn-dark:hover{background:var(--bordeaux);transform:translateY(-3px)}
+
+  /* hero visual: layered display-case photo with floating seal + caption */
+  .hero-visual{position:relative}
+  .hero-frame{
+    position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;
+    box-shadow:var(--shadow-card);
+    border:1px solid var(--cream-line);
+  }
+  .hero-frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s var(--ease)}
+  .hero-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(20,8,12,.45))}
+  .hero-visual:hover .hero-frame img{transform:scale(1.14)}
+  .hero-badge{
+    position:absolute;inset-block-start:-18px;inset-inline-start:-18px;z-index:3;
+    background:var(--ivory);border:1px solid var(--cream-line);border-radius:14px;
+    padding:.8rem 1rem;box-shadow:var(--shadow-soft);display:flex;align-items:center;gap:.6rem;
+  }
+  .hero-badge .seal{width:34px;height:34px}
+  .hero-badge .seal .st{stroke:var(--gold);fill:none;stroke-width:6}
+  .hero-badge b{font-family:"Reem Kufi",serif;font-size:.95rem;color:var(--ink);display:block;line-height:1.2}
+  .hero-badge span{font-size:.72rem;color:var(--muted)}
+  .hero-rating{
+    position:absolute;inset-block-end:14px;inset-inline-end:14px;z-index:3;color:#fff;
+    display:flex;align-items:center;gap:.5rem;font-size:.86rem;font-weight:500;
+    background:rgba(20,8,12,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    padding:.45rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.18);
+  }
+  .hero-rating .stars{color:var(--gold-bright);letter-spacing:.05em}
+
+  .hero-marquee{
+    position:absolute;inset-block-end:0;inset-inline:0;z-index:1;border-top:1px solid var(--cream-line);
+    padding-block:.7rem;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+            mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+  }
+  .hero-marquee ul{display:flex;gap:2.6rem;list-style:none;width:max-content;animation:marq 28s linear infinite}
+  @media(prefers-reduced-motion:reduce){.hero-marquee ul{animation:none}}
+  .hero-marquee li{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.05rem;color:var(--muted);white-space:nowrap;display:flex;align-items:center;gap:2.6rem}
+  .hero-marquee li::after{content:"✦";color:var(--gold)}
+  @keyframes marq{to{transform:translateX(50%)}}
+
+  /* ---------------- SHARED SECTION TITLE ---------------- */
+  .sec-head{text-align:center;max-width:46ch;margin-inline:auto;margin-bottom:clamp(2.2rem,6vw,3.5rem)}
+  .sec-head h2{font-size:clamp(2rem,7vw,3.4rem);margin-block:1rem .9rem;line-height:1.08}
+  .sec-head p{color:var(--ink-soft);font-size:clamp(1rem,3vw,1.12rem)}
+  .pad{padding-block:clamp(4rem,12vw,7.5rem)}
+
+  /* ---------------- ABOUT ---------------- */
+  #about{background:linear-gradient(180deg,var(--ivory),var(--ivory-2))}
+  .about-grid{display:grid;gap:clamp(2rem,6vw,4rem);grid-template-columns:1fr;align-items:center}
+  @media(min-width:880px){.about-grid{grid-template-columns:.9fr 1.1fr}}
+  .about-imgs{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+  .about-imgs figure{border-radius:14px;overflow:hidden;box-shadow:var(--shadow-soft);border:1px solid var(--cream-line)}
+  .about-imgs img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform 1s var(--ease)}
+  .about-imgs figure:hover img{transform:scale(1.07)}
+  .about-imgs figure:first-child{margin-top:2.2rem}
+  .about-text .eyebrow{margin-bottom:1rem}
+  .about-text h2{font-size:clamp(1.9rem,6vw,3rem);margin-bottom:1.2rem;line-height:1.12}
+  .about-text p{margin-bottom:1.1rem;font-size:clamp(1rem,2.8vw,1.1rem)}
+  .about-stats{display:flex;flex-wrap:wrap;gap:clamp(1.2rem,5vw,2.6rem);margin-top:2rem;padding-top:1.8rem;border-top:1px solid var(--cream-line)}
+  .stat b{font-family:"Reem Kufi",serif;font-size:clamp(1.7rem,6vw,2.4rem);display:block;line-height:1}
+  .stat span{font-size:.85rem;color:var(--muted)}
+
+  /* ---------------- COLLECTIONS ---------------- */
+  .coll-grid{display:grid;gap:clamp(1rem,3vw,1.6rem);grid-template-columns:1fr}
+  @media(min-width:680px){.coll-grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:1000px){.coll-grid{grid-template-columns:repeat(3,1fr)}}
+  .coll-card{
+    position:relative;border-radius:16px;overflow:hidden;min-height:clamp(330px,52vw,420px);
+    display:flex;align-items:flex-end;color:#fff;box-shadow:var(--shadow-card);
+    border:1px solid rgba(0,0,0,.04);
+    transition:transform .55s var(--ease),box-shadow .55s var(--ease);
+  }
+  .coll-card:hover{transform:translateY(-6px)}
+  .coll-card .bg{position:absolute;inset:0;z-index:0}
+  .coll-card .bg img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+  .coll-card:hover .bg img{transform:scale(1.09)}
+  .coll-card .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,8,12,.05) 30%,rgba(20,8,12,.82))}
+  /* type-led cards (no photo) */
+  .coll-card.type{background:var(--ink);color:var(--ivory);align-items:stretch}
+  .coll-card.type.bordeaux{background:radial-gradient(120% 120% at 100% 0%,var(--bordeaux-soft),var(--bordeaux))}
+  .coll-inner{position:relative;z-index:1;padding:clamp(1.4rem,4vw,1.9rem);width:100%}
+  .coll-card h3{color:#fff;font-size:clamp(1.4rem,4.5vw,1.7rem);margin-bottom:.4rem}
+  .coll-card.type h3{color:var(--ivory)}
+  .coll-card .num{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--gold-bright);font-size:.95rem;letter-spacing:.1em;display:block;margin-bottom:.7rem}
+  .coll-card p{font-size:.95rem;color:rgba(255,255,255,.84);line-height:1.7}
+  .coll-card .tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
+  .coll-card .tags span{font-size:.74rem;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.28rem .7rem;color:rgba(255,255,255,.92)}
+  .coll-card .arrow{margin-top:1.2rem;display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;color:var(--gold-bright);font-weight:500}
+  .coll-card .arrow svg{width:16px;height:16px;fill:currentColor;transition:transform .4s var(--ease)}
+  .coll-card:hover .arrow svg{transform:translateX(-5px)}
+
+  /* ---------------- GALLERY ---------------- */
+  #gallery{background:linear-gradient(180deg,var(--ivory-2),var(--ivory))}
+  .gal-grid{display:grid;gap:clamp(.7rem,2vw,1.1rem);grid-template-columns:repeat(2,1fr);grid-auto-rows:1fr}
+  @media(min-width:760px){.gal-grid{grid-template-columns:repeat(4,1fr)}}
+  .gal-item{position:relative;border-radius:14px;overflow:hidden;box-shadow:var(--shadow-soft);border:1px solid var(--cream-line);cursor:pointer}
+  .gal-item img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease);will-change:transform}
+  .gal-item:hover img{transform:scale(1.1)}
+  .gal-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(20,8,12,.4));opacity:0;transition:opacity .5s}
+  .gal-item:hover::after{opacity:1}
+  .gal-item .cap{position:absolute;inset-block-end:.7rem;inset-inline-start:.8rem;color:#fff;font-size:.82rem;z-index:2;opacity:0;transform:translateY(8px);transition:.5s var(--ease)}
+  .gal-item:hover .cap{opacity:1;transform:none}
+  .g-wide{grid-column:span 2}
+  .g-tall{grid-row:span 2}
+  @media(min-width:760px){.gal-item.feat{grid-column:span 2;grid-row:span 2}}
+
+  /* ---------------- HOURS + MAP ---------------- */
+  #visit{background:var(--ink);color:var(--ivory);overflow:hidden;position:relative}
+  #visit::before{content:"";position:absolute;inset:0;opacity:.5;
+    background:radial-gradient(50% 50% at 90% 0%,rgba(216,173,83,.16),transparent 70%),radial-gradient(60% 60% at 0% 100%,rgba(90,20,38,.4),transparent 70%)}
+  #visit .wrap{position:relative;z-index:1}
+  .visit-grid{display:grid;gap:clamp(2rem,5vw,3.5rem);grid-template-columns:1fr}
+  @media(min-width:900px){.visit-grid{grid-template-columns:.9fr 1.1fr}}
+  #visit .eyebrow{color:var(--gold-bright)}
+  #visit .eyebrow::before,#visit .eyebrow::after{background:linear-gradient(90deg,transparent,var(--gold-bright))}
+  #visit h2{color:var(--ivory);font-size:clamp(2rem,6vw,3rem);margin-block:1rem 1.3rem}
+  .visit-info p.addr{color:rgba(255,255,255,.8);font-size:1.08rem;margin-bottom:1.8rem;max-width:34ch}
+  .hours-card{
+    background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);border-radius:16px;
+    padding:clamp(1.2rem,4vw,1.7rem);margin-bottom:1.6rem;
+  }
+  .hours-card .hrow{display:flex;align-items:center;justify-content:space-between;padding-block:.6rem;border-bottom:1px dashed rgba(255,255,255,.12)}
+  .hours-card .hrow:last-child{border-bottom:0}
+  .hours-card .hrow span:first-child{color:rgba(255,255,255,.78)}
+  .hours-card .hrow .t{color:var(--gold-bright);font-weight:500;font-family:"Tajawal"}
+  .open-now{display:inline-flex;align-items:center;gap:.5rem;font-size:.86rem;color:#9be8b6;margin-bottom:.4rem}
+  .open-now .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2.4s infinite}
+  @media(prefers-reduced-motion:reduce){.open-now .dot{animation:none}}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.55)}70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+  .map-frame{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 70px -30px rgba(0,0,0,.7);aspect-ratio:4/3;min-height:320px}
+  .map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.15) contrast(1.02)}
+  .map-dir{margin-top:1.1rem}
+
+  /* ---------------- CONTACT ---------------- */
+  #contact{background:linear-gradient(180deg,var(--ivory),var(--ivory-2))}
+  .contact-card{
+    background:var(--ivory);border:1px solid var(--cream-line);border-radius:22px;
+    box-shadow:var(--shadow-card);padding:clamp(2rem,6vw,3.6rem);text-align:center;position:relative;overflow:hidden;
+  }
+  .contact-card::before{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:3px;background:var(--grad-gold)}
+  .contact-card .seal{width:60px;height:60px;margin-inline:auto;margin-bottom:1rem}
+  .contact-card .seal .st{stroke:var(--gold);fill:none;stroke-width:6}
+  .contact-card h2{font-size:clamp(1.9rem,6vw,3rem);margin-bottom:.7rem}
+  .contact-card p.sub{color:var(--ink-soft);max-width:42ch;margin-inline:auto;margin-bottom:2rem;font-size:clamp(1rem,3vw,1.12rem)}
+  .contact-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.9rem;margin-bottom:1.4rem}
+  .contact-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1.6rem;color:var(--muted);font-size:.92rem;padding-top:1.6rem;border-top:1px solid var(--cream-line)}
+  .contact-meta a{display:inline-flex;align-items:center;gap:.45rem;transition:color .3s}
+  .contact-meta a:hover{color:var(--gold-deep)}
+  .contact-meta svg{width:16px;height:16px;fill:currentColor}
+
+  /* portfolio proof strip */
+  .proof{margin-top:clamp(2rem,6vw,3rem);text-align:center}
+  .proof .line{font-size:.92rem;color:var(--muted)}
+  .proof a{color:var(--gold-deep);font-weight:500;border-bottom:1px solid var(--cream-line)}
+
+  /* ---------------- FOOTER ---------------- */
+  footer{background:var(--ink);color:rgba(255,255,255,.7);padding-block:clamp(2.6rem,7vw,3.6rem)}
+  .foot-grid{display:flex;flex-wrap:wrap;gap:1.4rem 2rem;align-items:center;justify-content:space-between}
+  .foot-brand{display:flex;align-items:center;gap:.8rem}
+  .foot-brand .seal{width:42px;height:42px}
+  .foot-brand .seal .st{stroke:var(--gold-bright);fill:none;stroke-width:6}
+  .foot-brand b{font-family:"Reem Kufi",serif;color:var(--ivory);font-size:1.15rem;display:block;line-height:1.2}
+  .foot-brand span{font-family:"Cormorant Garamond",serif;letter-spacing:.3em;font-size:.65rem;text-transform:uppercase;color:var(--gold-bright)}
+  .foot-links{display:flex;flex-wrap:wrap;gap:1rem 1.4rem;font-size:.9rem}
+  .foot-links a{transition:color .3s}.foot-links a:hover{color:var(--gold-bright)}
+  .foot-bottom{margin-top:2rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;justify-content:space-between;align-items:center;font-size:.82rem;color:rgba(255,255,255,.5)}
+  .credit{display:inline-flex;align-items:center;gap:.5rem}
+  .credit a{color:var(--gold-bright);font-weight:500;transition:opacity .3s}
+  .credit a:hover{opacity:.8}
+
+  /* floating WhatsApp (mobile) */
+  .fab{
+    position:fixed;inset-block-end:18px;inset-inline-end:18px;z-index:40;width:58px;height:58px;border-radius:50%;
+    background:#1f7a4d;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 14px 30px -8px rgba(31,122,77,.7);transition:transform .4s var(--ease);
+  }
+  .fab svg{width:30px;height:30px;fill:#fff}
+  .fab:hover{transform:scale(1.08)}
+  @media(min-width:920px){.fab{display:none}}
+
+  /* ---------------- SCROLL REVEAL ---------------- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}.reveal.d5{transition-delay:.4s}
+  @media(prefers-reduced-motion:reduce){
+    .reveal{opacity:1!important;transform:none!important;transition:none}
+    *{animation:none!important}
+    .hero-frame img,.coll-card .bg img,.gal-item img,.about-imgs img{transform:none!important}
+  }
+
+  /* hero entrance */
+  .h-anim{opacity:0;transform:translateY(22px);animation:rise .9s var(--ease) forwards}
+  .h-anim.a1{animation-delay:.1s}.h-anim.a2{animation-delay:.24s}.h-anim.a3{animation-delay:.38s}.h-anim.a4{animation-delay:.52s}.h-anim.a5{animation-delay:.66s}
+  .hero-visual.h-anim{transform:translateY(34px) scale(.98)}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media(prefers-reduced-motion:reduce){.h-anim{opacity:1;transform:none;animation:none}}
+</style>
+</head>
+<body>
+
+<!-- ===== reusable seal SVG (geometric Kufic-inspired mark) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="seal" viewBox="0 0 100 100">
+    <g class="st" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="22" y="22" width="56" height="56" transform="rotate(45 50 50)"/>
+      <rect x="30" y="30" width="40" height="40"/>
+      <path d="M50 14 L50 86 M14 50 L86 50"/>
+      <path d="M38 38 L62 38 L62 62 L38 62 Z"/>
+      <path d="M50 38 L50 62 M38 50 L62 50"/>
+    </g>
+  </symbol>
+</svg>
+
+<header id="header">
+  <div class="bar">
+    <a href="#top" class="brand" aria-label="مجوهرات العطاس">
+      <svg class="seal" viewBox="0 0 100 100"><use href="#seal"/></svg>
+      <span class="brand-name"><b>مجوهرات العطاس</b><span>Attas Jewelry</span></span>
+    </a>
+    <nav class="desktop" aria-label="التنقل الرئيسي">
+      <a href="#about">نبذة</a>
+      <a href="#collections">المجموعات</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#visit">الموقع</a>
+      <a href="#contact">تواصل معنا</a>
+      <a class="header-cta" href="https://wa.me/962798888658" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.5-.3.3c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.7.9.8 1.7 1 2 1.2.3.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+        واتساب
+      </a>
+    </nav>
+    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobileMenu" aria-label="قائمة الجوال">
+  <svg class="seal-big" viewBox="0 0 100 100"><use href="#seal"/></svg>
+  <a href="#about">نبذة</a>
+  <a href="#collections">المجموعات</a>
+  <a href="#gallery">المعرض</a>
+  <a href="#visit">الموقع والساعات</a>
+  <a href="#contact">تواصل معنا</a>
+  <a href="https://wa.me/962798888658" target="_blank" rel="noopener" style="color:var(--gold-deep)">تواصل عبر واتساب ↗</a>
+</nav>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow h-anim a1 solo">Avenue Mall · Swefieh · Amman</span>
+        <h1>
+          <span class="h-anim a2">مجوهراتٌ</span>
+          <span class="l2 goldtext h-anim a3">تُروى كحكاية</span>
+        </h1>
+        <span class="latin-name h-anim a3">Attas Jewelry</span>
+        <p class="lede h-anim a4">من الذهب التقليدي الفاخر إلى القطع العصرية الأنيقة — في مجوهرات العطاس نصوغ لكِ لحظةً تُخلَّد، في قلب أفينيو مول بالصويفية.</p>
+        <div class="hero-actions h-anim a5">
+          <a class="btn btn-wa" href="https://wa.me/962798888658" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.5-.3.3c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.7.9.8 1.7 1 2 1.2.3.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+            تواصلوا عبر واتساب
+          </a>
+          <a class="btn btn-ghost" href="#collections">استعرض المجموعات</a>
+        </div>
+      </div>
+
+      <div class="hero-visual h-anim a4">
+        <div class="hero-badge">
+          <svg class="seal" viewBox="0 0 100 100"><use href="#seal"/></svg>
+          <div><b>ذهب عيار ٢١</b><span>أصالة مضمونة</span></div>
+        </div>
+        <div class="hero-frame">
+          <img src="assets/photo-4.jpg" alt="طقم مجوهرات ذهبي تقليدي فاخر من مجوهرات العطاس" width="800" height="1000" />
+        </div>
+        <div class="hero-rating">
+          <span class="stars">★★★★★</span>
+          <span>٤٫٦ — تقييم زبائننا</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-marquee" aria-hidden="true">
+      <ul>
+        <li>أطقم زفاف</li><li>أساور</li><li>خواتم</li><li>قلائد</li><li>هدايا فاخرة</li><li>ذهب عيار ٢١</li>
+        <li>أطقم زفاف</li><li>أساور</li><li>خواتم</li><li>قلائد</li><li>هدايا فاخرة</li><li>ذهب عيار ٢١</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="pad">
+    <div class="wrap about-grid">
+      <div class="about-imgs reveal">
+        <figure><img src="assets/photo-3.jpg" alt="أساور وخواتم ذهبية عصرية أنيقة" width="500" height="660" loading="lazy" /></figure>
+        <figure><img src="assets/photo-1.jpg" alt="واجهة محل مجوهرات العطاس في أفينيو مول" width="500" height="660" loading="lazy" /></figure>
+      </div>
+      <div class="about-text">
+        <span class="eyebrow reveal">نبذة عنّا</span>
+        <h2 class="reveal d1">حِرفةٌ تليق<br/>بأثمن لحظاتكِ</h2>
+        <p class="reveal d2">في مجوهرات العطاس، نؤمن أن لكل قطعة قصة تُروى — فمنذ افتتاحنا في أفينيو مول بالصويفية، اخترنا أن نجمع بين دفء الذهب الأصيل وأناقة التصميم المعاصر، لنقدّم لزبائننا مجموعةً تناسب كل ذوق ومناسبة.</p>
+        <p class="reveal d3">نختار قطعنا بعناية فائقة، من الأطقم التقليدية الفخمة التي تُحيي مناسبات العمر، إلى الخواتم والأساور العصرية الأنيقة للإطلالة اليومية. خبرةٌ في الصياغة، ووضوحٌ في السعر، ولمسةٌ شخصية في كل تفصيل.</p>
+        <div class="about-stats">
+          <div class="stat reveal d2"><b class="goldtext">٤٫٦★</b><span>تقييم ٤٢ زبوناً</span></div>
+          <div class="stat reveal d3"><b class="goldtext">٢١</b><span>عيار الذهب الأصيل</span></div>
+          <div class="stat reveal d4"><b class="goldtext">١٠م</b><span>يومياً حتى المساء</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COLLECTIONS ============ -->
+  <section id="collections" class="pad">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow solo">المجموعات</span>
+        <h2>لكل مناسبةٍ بريقُها</h2>
+        <p>تشكيلةٌ مختارة بعناية تنتقل بكِ من رمزية الزفاف التقليدية إلى رهافة القطع اليومية.</p>
+      </div>
+
+      <div class="coll-grid">
+        <!-- photo-led: traditional sets -->
+        <article class="coll-card reveal">
+          <div class="bg"><img src="assets/photo-4.jpg" alt="أطقم الزفاف الذهبية التقليدية" width="600" height="500" loading="lazy" /></div>
+          <div class="coll-inner">
+            <span class="num">٠١ — Bridal</span>
+            <h3>أطقم الزفاف</h3>
+            <p>أطقم ذهب عيار ٢١ كاملة — قلادة وأساور وخواتم وأقراط — لمناسبة العمر بكل فخامتها.</p>
+            <div class="tags"><span>قلائد</span><span>أساور</span><span>أطقم كاملة</span></div>
+            <span class="arrow">استفسري عبر واتساب
+              <svg viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" /></svg>
+            </span>
+          </div>
+        </article>
+
+        <!-- photo-led: modern everyday -->
+        <article class="coll-card reveal d1">
+          <div class="bg"><img src="assets/photo-3.jpg" alt="خواتم وأساور ذهبية عصرية" width="600" height="500" loading="lazy" /></div>
+          <div class="coll-inner">
+            <span class="num">٠٢ — Everyday</span>
+            <h3>القطع العصرية</h3>
+            <p>خواتم وأساور بتصاميم مينيمال أنيقة، بلمسات من الذهب الأبيض والميناء — لإطلالتكِ اليومية.</p>
+            <div class="tags"><span>خواتم</span><span>أساور</span><span>تصاميم حديثة</span></div>
+            <span class="arrow">استفسري عبر واتساب
+              <svg viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" /></svg>
+            </span>
+          </div>
+        </article>
+
+        <!-- type-led: gifts -->
+        <article class="coll-card type bordeaux reveal d2">
+          <div class="coll-inner">
+            <span class="num">٠٣ — Gifting</span>
+            <h3>هدايا تليق بهم</h3>
+            <p>اختاري الهدية المثالية، ونحن نتكفّل بتغليفها بأناقتنا المميّزة بلونها العنّابي وختمها الذهبي — جاهزةً لإسعاد من تحبّين.</p>
+            <div class="tags"><span>تغليف فاخر</span><span>استشارة شخصية</span></div>
+            <span class="arrow">اطلبي هديتكِ
+              <svg viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" /></svg>
+            </span>
+          </div>
+        </article>
+      </div>
+
+      <div class="reveal d2" style="text-align:center;margin-top:clamp(2rem,5vw,3rem)">
+        <a class="btn btn-dark" href="https://wa.me/962798888658" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.5-.3.3c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.7.9.8 1.7 1 2 1.2.3.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+          اسألوا عن قطعةٍ معيّنة
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery" class="pad">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow solo">المعرض</span>
+        <h2>لمحاتٌ من بريقنا</h2>
+        <p>صورٌ حقيقية من قطعنا ومن واجهة محلّنا في أفينيو مول.</p>
+      </div>
+      <div class="gal-grid">
+        <figure class="gal-item feat reveal">
+          <img src="assets/photo-4.jpg" alt="طقم ذهبي تقليدي فاخر" width="800" height="800" loading="lazy" />
+          <figcaption class="cap">طقم زفاف ذهبي · عيار ٢١</figcaption>
+        </figure>
+        <figure class="gal-item g-tall reveal d1">
+          <img src="assets/photo-3.jpg" alt="أساور وخواتم عصرية" width="400" height="800" loading="lazy" />
+          <figcaption class="cap">أساور وخواتم عصرية</figcaption>
+        </figure>
+        <figure class="gal-item reveal d2">
+          <img src="assets/photo-1.jpg" alt="واجهة محل مجوهرات العطاس" width="400" height="400" loading="lazy" />
+          <figcaption class="cap">واجهتنا · أفينيو مول</figcaption>
+        </figure>
+        <figure class="gal-item reveal d3">
+          <img src="assets/photo-2.jpg" alt="تغليف الهدايا العنّابي بختم العطاس الذهبي" width="400" height="400" loading="lazy" />
+          <figcaption class="cap">تغليف هدايانا الفاخر</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT (hours + map) ============ -->
+  <section id="visit" class="pad">
+    <div class="wrap visit-grid">
+      <div class="visit-info">
+        <span class="eyebrow reveal solo">ساعات العمل والموقع</span>
+        <h2 class="reveal d1">زورونا في<br/>أفينيو مول</h2>
+        <p class="addr reveal d2">شارع صلاح الشيمات ١٣، أفينيو مول، الصويفية، عمّان — الأردن.</p>
+
+        <div class="hours-card reveal d2">
+          <span class="open-now"><span class="dot"></span> مفتوحٌ الآن</span>
+          <div class="hrow"><span>السبت — الخميس</span><span class="t">١٠:٠٠ ص — ١٠:٠٠ م</span></div>
+          <div class="hrow"><span>الجمعة</span><span class="t">٢:٠٠ م — ١٠:٠٠ م</span></div>
+          <div class="hrow"><span>يومياً</span><span class="t">حتى ١٠:٠٠ مساءً</span></div>
+        </div>
+
+        <div class="map-dir reveal d3">
+          <a class="btn btn-wa" style="background:var(--gold);box-shadow:0 14px 30px -14px rgba(182,137,47,.7)" href="https://www.google.com/maps/place/Attas+Jewelry/@31.9569799,35.8690379,17z/data=!4m2!3m1!1s0x151ca1cd55af206f:0x2fa29f708ec9c6b9" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg>
+            احصلوا على الاتجاهات
+          </a>
+        </div>
+      </div>
+
+      <div class="map-frame reveal d2">
+        <iframe
+          src="https://maps.google.com/maps?q=31.9569799,35.8690379&z=17&hl=ar&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="موقع مجوهرات العطاس على خرائط جوجل"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="pad">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <svg class="seal" viewBox="0 0 100 100"><use href="#seal"/></svg>
+        <span class="eyebrow solo">تواصل معنا</span>
+        <h2>دعونا نصوغ لكِ<br/>قطعتكِ القادمة</h2>
+        <p class="sub">سواء كنتِ تبحثين عن هديةٍ مميّزة، أو طقم زفافٍ كامل، أو قطعةٍ عصرية تليق بكِ — فريقنا جاهزٌ لمساعدتكِ. راسلونا عبر واتساب لأسرع رد.</p>
+        <div class="contact-actions">
+          <a class="btn btn-wa" href="https://wa.me/962798888658" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.5-.3.3c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.7.9.8 1.7 1 2 1.2.3.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+            راسلونا عبر واتساب
+          </a>
+          <a class="btn btn-ghost" href="tel:+962798888658">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V21c0 .6-.4 1-1 1A18 18 0 0 1 2 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.3 1l-2.2 2.3Z"/></svg>
+            اتصلوا بنا
+          </a>
+        </div>
+        <div class="contact-meta">
+          <a href="tel:+962798888658" dir="ltr">
+            <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V21c0 .6-.4 1-1 1A18 18 0 0 1 2 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.3 1l-2.2 2.3Z"/></svg>
+            +962&nbsp;79&nbsp;888&nbsp;8658
+          </a>
+          <a href="https://instagram.com/attasjewelry" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 8.5 2.6 8.9 2.6 12s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4Zm0 3.1A4.9 4.9 0 1 1 12 17a4.9 4.9 0 0 1 0-9.8Zm0 8.1A3.2 3.2 0 1 0 12 8.8a3.2 3.2 0 0 0 0 6.4Zm6.2-8.3a1.1 1.1 0 1 1-2.3 0 1.1 1.1 0 0 1 2.3 0Z"/></svg>
+            attasjewelry@
+          </a>
+          <span dir="ltr">📍 Avenue Mall · Swefieh</span>
+        </div>
+
+        <div class="proof">
+          <p class="line">
+            موقعٌ من تصميم وكالة متخصّصة في تقديم العلامات التجارية الفاخرة — من بين أعمالنا
+            <a href="https://khalilijewellery.com" target="_blank" rel="noopener">مجوهرات الخليلي (Khalili Jewellery)</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <svg class="seal" viewBox="0 0 100 100"><use href="#seal"/></svg>
+        <div><b>مجوهرات العطاس</b><span>Attas Jewelry · Amman</span></div>
+      </div>
+      <nav class="foot-links" aria-label="روابط التذييل">
+        <a href="#about">نبذة</a>
+        <a href="#collections">المجموعات</a>
+        <a href="#gallery">المعرض</a>
+        <a href="#visit">الموقع</a>
+        <a href="#contact">تواصل معنا</a>
+        <a href="https://instagram.com/attasjewelry" target="_blank" rel="noopener">إنستغرام</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>© ٢٠٢٦ مجوهرات العطاس — أفينيو مول، الصويفية، عمّان. جميع الحقوق محفوظة.</span>
+      <span class="credit">
+        صُمّم بواسطة <a href="https://aro.solutions" target="_blank" rel="noopener">ARO Solutions</a>
+        &nbsp;·&nbsp; <span style="opacity:.7">Demo by ARO Solutions</span>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/962798888658" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.5-.3.3c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.7.9.8 1.7 1 2 1.2.3.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
+</a>
+
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* sticky condensing header */
+  var header = document.getElementById("header");
+  var onScroll = function(){
+    if(window.scrollY > 24) header.classList.add("scrolled");
+    else header.classList.remove("scrolled");
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, {passive:true});
+
+  /* mobile menu */
+  var burger = document.getElementById("burger");
+  var menu = document.getElementById("mobileMenu");
+  var toggle = function(open){
+    burger.setAttribute("aria-expanded", open ? "true":"false");
+    menu.classList.toggle("open", open);
+    document.body.style.overflow = open ? "hidden":"";
+  };
+  burger.addEventListener("click", function(){ toggle(!menu.classList.contains("open")); });
+  menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ toggle(false); }); });
+  document.addEventListener("keydown", function(e){ if(e.key==="Escape" && menu.classList.contains("open")) toggle(false); });
+
+  /* scroll reveal */
+  var reveals = document.querySelectorAll(".reveal");
+  if(reduce || !("IntersectionObserver" in window)){
+    reveals.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12, rootMargin:"0px 0px -8% 0px"});
+    reveals.forEach(function(el){ io.observe(el); });
+  }
+
+  /* gentle gallery + hero parallax (transform only, rAF-throttled) */
+  if(!reduce){
+    var feat = document.querySelector(".gal-item.feat img");
+    var heroImg = document.querySelector(".hero-frame img");
+    var ticking = false;
+    var apply = function(){
+      var y = window.scrollY;
+      if(heroImg){ heroImg.style.transform = "scale(1.08) translateY(" + (y*0.03) + "px)"; }
+      if(feat){
+        var r = feat.getBoundingClientRect();
+        var off = (r.top - window.innerHeight/2) * -0.025;
+        feat.style.transform = "scale(1.06) translateY(" + off + "px)";
+      }
+      ticking = false;
+    };
+    window.addEventListener("scroll", function(){
+      if(!ticking){ window.requestAnimationFrame(apply); ticking = true; }
+    }, {passive:true});
+    apply();
+  }
+})();
+</script>
+</body>
+</html>

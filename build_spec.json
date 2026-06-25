@@ -1,0 +1,26 @@
+{
+  "id": "N4",
+  "name": "Attas Jewelry",
+  "slug": "attas-jewelry",
+  "arabic_name": "مجوهرات العطاس",
+  "phone": "+962798888658",
+  "whatsapp": "962798888658",
+  "category": "jewelry store",
+  "address": "Salah Al-Shemat St 13, Avenue Mall, Swefieh, Amman",
+  "hours_hint": "til 10PM",
+  "scout_notes": "مجوهرات العطاس; Snapchat-only (no domain); 4.6★ (42); in Avenue Mall",
+  "facebook_url": "",
+  "instagram_url": "https://instagram.com/attasjewelry",
+  "maps_url": "https://www.google.com/maps/place/Attas+Jewelry/@31.9569799,35.8690379,17z/data=!4m2!3m1!1s0x151ca1cd55af206f:0x2fa29f708ec9c6b9",
+  "lat": "31.9569799",
+  "lng": "35.8690379",
+  "map_embed": "https://maps.google.com/maps?q=31.9569799,35.8690379&z=17&hl=ar&output=embed",
+  "photos": [
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEg6XuNvrnxASWE_3iMZd4sfaBqClJtppU1nT4mwU3BRYscy1u0psw6TYcG8Gu2eMvCozFFxtfqX2W0tcFoWf65krLEk8Ta3DKOiDOMIote4IgKopNb9ypPd-p91YACU-ivsfRZ8q_EpIxe=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHdKJtb24XedfqEbJ4YR14-mthAcqTPF87syP1_P9fXOF3NzlPpGSIGbNn8YT2LGegpumqfgfs_m9fmfqtMoHZCj_YlK72UHgdFbni8xSPy0iDRHDN4VJFjAwhy3p5Ki9DKjgprRWbksDpK=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG79palI8xs19k7XA_hetPki3Q_TSbcvtXZpNy7ypxJkPhFlSdjEAnCqoZgSvnRhajhhnj2go0Te6eQe-CIKjrP6Qbps9luiMEXE5TInG3m15cvdD8oSM8yDdk5NEoHNe16CF3SfDRNpL0=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHbNuridp-QW6Lygf4HZWAtTMXgLENxKmcDuB4kNValcawIGY82jbUa30L5YABuvo8SWvqTBxWI02YVM8Z1xsOqSEpAvY6PQxcWuE14xp5ZEjIIls65H3pbI2Yc7sX7rToJoFnVZVksAlg=w1280-h960-k-no"
+  ],
+  "repo": "demo-attas-jewelry",
+  "demo_url": "https://aro-software.github.io/demo-attas-jewelry/"
+}
